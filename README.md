@@ -8,13 +8,17 @@
 
 A simple, lightweight two-dice roller built with Flutter. Tap either die on screen to roll both dice at once and generate a new random pair from 1 to 6.
 
+## Demo
+
+<p align="center">
+  <img src="screenshots/demo.gif" width="240" alt="Dicee app demo"/>
+</p>
+
 ## Screenshots
 
 | App Icon | Splash Screen | Initial State | After Rolling |
 | :---: | :---: | :---: | :---: |
 | <img src="screenshots/logo.png" width="200" alt="Dicee app icon on Android home screen"/> | <img src="screenshots/splash_screen.png" width="200" alt="Dicee splash screen"/> | <img src="screenshots/main_screen.png" width="200" alt="Initial screen showing two dice on 1"/> | <img src="screenshots/main_screen(1).png" width="200" alt="Rolled dice showing 2 and 3"/> |
-
-A short screen recording of the app in action is also available here: [Watch demo video](screenshots/A_short_video_of_the_application.mp4).
 
 ## Key Features
 
@@ -41,7 +45,7 @@ Dicee/
 │   ├── dice4.png
 │   ├── dice5.png
 │   └── dice6.png
-├── screenshots/               # App screenshots and short demo video
+├── screenshots/               # App screenshots and demo GIF
 ├── android/                   # Android host project (Gradle 9.5.0, AGP 9.3.1, Kotlin 2.4.20)
 ├── ios/                       # iOS host project
 ├── web/                       # Web host files

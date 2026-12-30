@@ -10,13 +10,17 @@
 
 یک اپلیکیشن ساده و سبک تاس‌انداز دو‌تایی ساخته‌شده با فلاتر. کافی است روی هرکدام از تاس‌ها بزنید تا هر دو تاس هم‌زمان چرخانده شوند و دو عدد تصادفی جدید بین ۱ تا ۶ نمایش داده شود.
 
+## دموی برنامه
+
+<p align="center">
+  <img src="screenshots/demo.gif" width="240" alt="دموی اجرای اپلیکیشن Dicee"/>
+</p>
+
 ## تصاویر برنامه
 
 | آیکون برنامه | صفحه شروع (Splash) | حالت اولیه | پس از انداختن تاس |
 | :---: | :---: | :---: | :---: |
 | <img src="screenshots/logo.png" width="200" alt="آیکون اپلیکیشن Dicee روی صفحه اصلی اندروید"/> | <img src="screenshots/splash_screen.png" width="200" alt="صفحه Splash اپلیکیشن Dicee"/> | <img src="screenshots/main_screen.png" width="200" alt="صفحه اصلی در حالت شروع با هر دو تاس روی عدد یک"/> | <img src="screenshots/main_screen(1).png" width="200" alt="صفحه اصلی پس از لمس تاس‌ها با نمایش اعداد دو و سه"/> |
-
-یک ویدیوی کوتاه از کارکرد برنامه هم در مخزن قرار دارد: [مشاهده ویدیوی کوتاه دمو](screenshots/A_short_video_of_the_application.mp4).
 
 ## ویژگی‌های اصلی
 
@@ -45,7 +49,7 @@ Dicee/
 │   ├── dice4.png
 │   ├── dice5.png
 │   └── dice6.png
-├── screenshots/               # اسکرین‌شات‌ها و ویدیوی کوتاه دمو
+├── screenshots/               # اسکرین‌شات‌ها و فایل GIF دمو
 ├── android/                   # پروژه اندروید با Gradle 9.5.0 و AGP 9.3.1 و Kotlin 2.4.20
 ├── ios/                       # پروژه iOS
 ├── web/                       # فایل‌های نسخه وب
