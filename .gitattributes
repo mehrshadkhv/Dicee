@@ -1,4 +1,6 @@
-# GitHub Linguist: this is a Flutter/Dart project.
+# GitHub Linguist: this is a Flutter/Dart project. Only Dart source should
+# contribute to the repository language statistics.
+* linguist-detectable=false
 *.dart linguist-language=Dart linguist-detectable=true
 
 # Flutter web bootstrap/assets are generated platform files, not app source.
